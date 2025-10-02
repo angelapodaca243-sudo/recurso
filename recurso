@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ComparteSabio - Comparte con Responsabilidad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .guide-step {
+            transition: all 0.3s ease;
+        }
+        
+        .guide-step:hover {
+            background-color: #f1f5f9;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i data-feather="book" class="h-8 w-8 text-indigo-600"></i>
+                        <span class="ml-2 text-xl font-bold text-gray-900">ComparteSabio</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="#" class="text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 border-indigo-500 text-sm font-medium">Inicio</a>
+                    <a href="#" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Guía</a>
+                    <a href="#" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Recursos</a>
+                    <a href="#" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Comunidad</a>
+                </div>
+                <div class="flex items-center">
+                    <button class="bg-indigo-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                        <i data-feather="user" class="w-4 h-4 inline mr-1"></i> Iniciar sesión
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-gradient">
+        <div class="max-w-7xl mx-auto py-16 px-4 sm:py-24 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+                Comparte conocimiento de forma responsable
+            </h1>
+            <p class="mt-6 max-w-3xl mx-auto text-xl text-indigo-100">
+                Una plataforma para estudiantes que promueve el intercambio ético de información académica.
+            </p>
+            <div class="mt-10 flex justify-center space-x-4">
+                <a href="#" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-indigo-700 bg-white hover:bg-gray-50">
+                    <i data-feather="arrow-right" class="w-5 h-5 mr-2"></i> Empieza ahora
+                </a>
+                <a href="#" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-800 bg-opacity-60 hover:bg-opacity-70">
+                    <i data-feather="info" class="w-5 h-5 mr-2"></i> Aprende más
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Características</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Comparte con confianza y responsabilidad
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    Herramientas diseñadas para fomentar el intercambio ético de información académica.
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
+                    <!-- Feature 1 -->
+                    <div class="card-hover transition-all duration-300 bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="p-6">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0 bg-indigo-100 p-3 rounded-md">
+                                    <i data-feather="shield" class="h-6 w-6 text-indigo-600"></i>
+                                </div>
+                                <div class="ml-5">
+                                    <h3 class="text-lg font-medium text-gray-900">Verificación de contenido</h3>
+                                </div>
+                            </div>
+                            <p class="mt-4 text-base text-gray-500">
+                                Sistema que ayuda a identificar y marcar contenido potencialmente sensible o protegido por derechos de autor.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="card-hover transition-all duration-300 bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="p-6">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0 bg-indigo-100 p-3 rounded-md">
+                                    <i data-feather="award" class="h-6 w-6 text-indigo-600"></i>
+                                </div>
+                                <div class="ml-5">
+                                    <h3 class="text-lg font-medium text-gray-900">Reconocimiento académico</h3>
+                                </div>
+                            </div>
+                            <p class="mt-4 text-base text-gray-500">
+                                Sistema de citación automática que garantiza el reconocimiento adecuado de las fuentes originales.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="card-hover transition-all duration-300 bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="p-6">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0 bg-indigo-100 p-3 rounded-md">
+                                    <i data-feather="users" class="h-6 w-6 text-indigo-600"></i>
+                                </div>
+                                <div class="ml-5">
+                                    <h3 class="text-lg font-medium text-gray-900">Comunidad responsable</h3>
+                                </div>
+                            </div>
+                            <p class="mt-4 text-base text-gray-500">
+                                Red de estudiantes comprometidos con el intercambio ético de conocimiento y recursos académicos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Guide Section -->
+    <div class="py-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Guía</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Cómo compartir contenido responsablemente
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    Sigue estos pasos para asegurarte de que estás compartiendo información de manera ética.
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <div class="space-y-10 md:space-y-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-10">
+                    <!-- Step 1 -->
+                    <div class="guide-step p-6 bg-white rounded-lg shadow-sm">
+                        <div class="flex">
+                            <div class="flex-shrink-0 flex items-center justify-center h-12 w-12 rounded-md bg-indigo-500 text-white">
+                                <span class="text-xl font-bold">1</span>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900">Verifica los derechos</h3>
+                                <p class="mt-2 text-base text-gray-500">
+                                    Antes de compartir, asegúrate de que el contenido no esté protegido por derechos de autor o que tengas permiso para compartirlo.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="guide-step p-6 bg-white rounded-lg shadow-sm">
+                        <div class="flex">
+                            <div class="flex-shrink-0 flex items-center justify-center h-12 w-12 rounded-md bg-indigo-500 text-white">
+                                <span class="text-xl font-bold">2</span>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900">Cita tus fuentes</h3>
+                                <p class="mt-2 text-base text-gray-500">
+                                    Siempre da crédito al autor original. Usa nuestro sistema de citación automática para hacerlo correctamente.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="guide-step p-6 bg-white rounded-lg shadow-sm">
+                        <div class="flex">
+                            <div class="flex-shrink-0 flex items-center justify-center h-12 w-12 rounded-md bg-indigo-500 text-white">
+                                <span class="text-xl font-bold">3</span>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900">Comparte conocimiento, no respuestas</h3>
+                                <p class="mt-2 text-base text-gray-500">
+                                    Enfócate en compartir conceptos y explicaciones, no soluciones completas a tareas o exámenes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="guide-step p-6 bg-white rounded-lg shadow-sm">
+                        <div class="flex">
+                            <div class="flex-shrink-0 flex items-center justify-center h-12 w-12 rounded-md bg-indigo-500 text-white">
+                                <span class="text-xl font-bold">4</span>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900">Reporta contenido inapropiado</h3>
+                                <p class="mt-2 text-base text-gray-500">
+                                    Si encuentras contenido que viola las normas académicas, repórtalo para mantener la integridad de la plataforma.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="bg-indigo-700">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:py-16 sm:px-6 lg:px-8 lg:py-20">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-8">
+                <div>
+                    <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
+                        <span class="block">¿Listo para unirte a nuestra comunidad?</span>
+                    </h2>
+                    <p class="mt-3 text-lg text-indigo-200">
+                        Regístrate ahora y comienza a compartir conocimiento de manera responsable con estudiantes de todo el mundo.
+                    </p>
+                </div>
+                <div class="mt-8 lg:mt-0 flex items-center justify-end">
+                    <div class="inline-flex rounded-md shadow">
+                        <a href="#" class="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-indigo-600 bg-white hover:bg-indigo-50">
+                            <i data-feather="user-plus" class="w-5 h-5 mr-2"></i> Crear cuenta
+                        </a>
+                    </div>
+                    <div class="ml-3 inline-flex">
+                        <a href="#" class="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-800 hover:bg-indigo-700">
+                            <i data-feather="info" class="w-5 h-5 mr-2"></i> Saber más
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+                <div class="col-span-2">
+                    <h3 class="text-white text-xl font-bold flex items-center">
+                        <i data-feather="book" class="h-6 w-6 text-indigo-400 mr-2"></i>
+                        ComparteSabio
+                    </h3>
+                    <p class="mt-4 text-gray-300 text-sm">
+                        Plataforma educativa que promueve el intercambio responsable de conocimiento entre estudiantes.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-white text-sm font-semibold tracking-wider uppercase">
+                        Navegación
+                    </h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-gray-300 hover:text-white">Inicio</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Guía</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Recursos</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Comunidad</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white text-sm font-semibold tracking-wider uppercase">
+                        Legal
+                    </h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-gray-300 hover:text-white">Política de privacidad</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Términos de servicio</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Directrices académicas</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-8 flex justify-between">
+                <p class="text-gray-400 text-sm">
+                    &copy; 2023 ComparteSabio. Todos los derechos reservados.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-gray-300">
+                        <i data-feather="twitter" class="h-5 w-5"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-gray-300">
+                        <i data-feather="facebook" class="h-5 w-5"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-gray-300">
+                        <i data-feather="instagram" class="h-5 w-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
